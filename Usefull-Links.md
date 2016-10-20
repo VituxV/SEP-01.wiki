@@ -14,7 +14,7 @@
 `**Team Notes**`
 `https://docs.google.com/spreadsheets/d/1UYs7SMCTLKZHLa4ALB10PuItVyuJ0qHJGI_P61CtBus/edit#gid=0`
 
-[Office 365 DownloAD](https://moodle.fstc.uni.lu/mod/forum/discuss.php?d=3963)
+[Office 365 Download](https://moodle.fstc.uni.lu/mod/forum/discuss.php?d=3963)
 
 `**Office **:`
 `FSTC Moodle: UNI.LU & MICROSOFT made Office 365 free for you!`
@@ -41,3 +41,9 @@ https://moodle.fstc.uni.lu/mod/forum/discuss.php?d=3963
 
 `**Confluenza**`
 `http://messir.uni.lu:8090/confluence/welcome.action`
+
+[Github home](https://github.com/)
+
+[Our Git Page]( https://github.com/VituxV/SEP-01)
+
+`https://github.com/VituxV/SEP-01`
