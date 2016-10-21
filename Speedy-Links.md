@@ -50,4 +50,5 @@
 `eduroam Configuration Assistant Tool`
 `https://cat.eduroam.org/`
 
-http://messir.uni.lu:8090/confluence/display/EXCALIBUR/iCrash+Distributed+Web+Application#iCrashDistributedWebApplication-1-Requiredthird-partyapplications
+[Advanced code](http://messir.uni.lu:8090/confluence/display/EXCALIBUR/iCrash+Distributed+Web+Application#iCrashDistributedWebApplication-1-Requiredthird-partyapplicati)
+`http://messir.uni.lu:8090/confluence/display/EXCALIBUR/iCrash+Distributed+Web+Application#iCrashDistributedWebApplication-1-Requiredthird-partyapplicati`ons
