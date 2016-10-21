@@ -1,4 +1,4 @@
-# Welcome to the SEP-01 wiki!
+# Welcome to the Software Engineering Program (SEP-01) wiki!
 
 
 
